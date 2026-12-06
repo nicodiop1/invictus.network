@@ -55,10 +55,10 @@ export function BrokerApp() {
       </section>
 
       <section className="broker-quick-actions" aria-label="Wallet actions">
-        <Link href="#send" className="broker-action-button"><span>↑</span>SEND</Link>
-        <Link href="#receive" className="broker-action-button"><span>↓</span>RECEIVE</Link>
-        <Link href="#swap" className="broker-action-button"><span>↕</span>SWAP</Link>
-        <button className="broker-action-button" type="button" disabled title="Buy is unavailable until a verified fiat on-ramp is configured"><span>+</span>BUY</button>
+        <Link href="#send" className="broker-action-button">Send</Link>
+        <Link href="#receive" className="broker-action-button">Receive</Link>
+        <Link href="#swap" className="broker-action-button">Swap</Link>
+        <button className="broker-action-button" type="button" disabled title="Buy is unavailable until a verified fiat on-ramp is configured">Buy</button>
       </section>
 
       <section className="broker-assets" id="assets" aria-labelledby="assets-title">
